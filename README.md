@@ -1,4 +1,5 @@
 # Clash Royale–Inspired Animated Navigation
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/NavBar_ClashRoyale_CSS)
 
 This repository is a small HTML, CSS and JavaScript experiment focused on recreating the feel of **Clash Royale's animated bottom navigation**. It is not a recreation of the game itself, and it is not a playable game.
 
